@@ -17,24 +17,15 @@ cd MAMO
 
 В папку `data` положите `train.csv` и `test.csv`. Дальше запускайте из папки проекта.
 
-**macOS**
-
-Если терминал пишет `command not found: python3.12`, сначала установите Python через [Homebrew](https://formulae.brew.sh/formula/python@3.12). Команды ниже выполняйте в папке `MAMO`.
+**macOS и Linux**
 
 ```bash
-brew install python@3.12
-"$(brew --prefix python@3.12)/bin/python3.12" -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
+python3.12 -m venv .venv &&
+.venv/bin/python -m pip install -r requirements.txt &&
 MPLBACKEND=Agg .venv/bin/python -m IPython -c "%run solution.ipynb"
 ```
 
-**Linux**
-
-```bash
-python3.12 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-MPLBACKEND=Agg .venv/bin/python -m IPython -c "%run solution.ipynb"
-```
+На Mac установка через Homebrew нужна только если `python3.12 --version` пишет, что команда не найдена. Тогда выполните `HOMEBREW_NO_AUTO_UPDATE=1 brew install python@3.12` один раз и вернитесь к блоку запуска.
 
 **Windows, PowerShell**
 

@@ -1,0 +1,12 @@
++.venv/
+data/*
+!data/.gitkeep
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# Графики с продажами и прогнозами отдельных товаров
+reports/figures/errors.png
+reports/figures/neighbors.png
+reports/figures/regression.png

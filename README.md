@@ -17,7 +17,18 @@ cd MAMO
 
 В папку `data` положите `train.csv` и `test.csv`. Дальше запускайте из папки проекта.
 
-**Linux и macOS**
+**macOS**
+
+Если терминал пишет `command not found: python3.12`, сначала установите Python через [Homebrew](https://formulae.brew.sh/formula/python@3.12). Команды ниже выполняйте в папке `MAMO`.
+
+```bash
+brew install python@3.12
+"$(brew --prefix python@3.12)/bin/python3.12" -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+MPLBACKEND=Agg .venv/bin/python -m IPython -c "%run solution.ipynb"
+```
+
+**Linux**
 
 ```bash
 python3.12 -m venv .venv
@@ -35,7 +46,7 @@ $env:MPLBACKEND = "Agg"
 Remove-Item Env:MPLBACKEND
 ```
 
-Первые две команды нужны при первом запуске. Если хотите посмотреть все графики, откройте ноутбук в VS Code, выберите ядро из `.venv` и нажмите **Run All**. В Kaggle достаточно подключить оба CSV через **Add Input** и запустить ячейки.
+Установка Python, создание окружения и установка зависимостей нужны один раз. Потом достаточно повторить команду запуска. Если хотите посмотреть все графики, откройте ноутбук в VS Code, выберите ядро из `.venv` и нажмите **Run All**. В Kaggle достаточно подключить оба CSV через **Add Input** и запустить ячейки.
 
 ## Как проверить результат
 
